@@ -1,0 +1,1783 @@
+[
+  {
+    "id": 208,
+    "disease_name": "Acute Respiratory Infection",
+    "disease_name_hindi": "तीव्र श्वसन संक्रमण",
+    "disease_name_tamil": "கடுமையான சுவாச தொற்று",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "তীব্র শ্বাসযন্ত্রের সংক্রমণ",
+    "common_symptoms": [
+      "cough",
+      "cold",
+      "fever",
+      "sore throat",
+      "difficulty breathing",
+      "chest pain"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "dosage": "500mg",
+          "frequency": "Three times daily",
+          "duration": "5-7 days"
+        },
+        {
+          "name": "Cough syrup",
+          "dosage": "10ml",
+          "frequency": "Three times daily"
+        },
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours if fever"
+        }
+      ],
+      "rest": true,
+      "hydration": "Warm fluids",
+      "steam_inhalation": true,
+      "follow_up": "3-5 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Common respiratory tract infection"
+  },
+  {
+    "id": 209,
+    "disease_name": "Diarrhea and Gastroenteritis",
+    "disease_name_hindi": "दस्त और आंत्रशोथ",
+    "disease_name_tamil": "வயிற்றுப்போக்கு மற்றும் இரைப்பை குடல் அழற்சி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ডায়রিয়া এবং গ্যাস্ট্রোএন্টেরাইটিস",
+    "common_symptoms": [
+      "loose stools",
+      "abdominal cramps",
+      "nausea",
+      "vomiting",
+      "dehydration",
+      "fever"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "ORS (Oral Rehydration Solution)",
+          "dosage": "After each loose stool",
+          "frequency": "As needed"
+        },
+        {
+          "name": "Zinc tablets",
+          "dosage": "20mg",
+          "frequency": "Once daily",
+          "duration": "14 days",
+          "note": "For children"
+        },
+        {
+          "name": "Loperamide",
+          "dosage": "2mg",
+          "frequency": "After each loose stool",
+          "note": "For adults only"
+        }
+      ],
+      "diet": "BRAT diet (Banana, Rice, Applesauce, Toast)",
+      "hydration": "Plenty of fluids and ORS",
+      "hygiene": "Handwashing with soap",
+      "follow_up": "2-3 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Intestinal infection causing diarrhea"
+  },
+  {
+    "id": 210,
+    "disease_name": "Tuberculosis (TB)",
+    "disease_name_hindi": "तपेदिक (टीबी)",
+    "disease_name_tamil": "காசநோய் (டிபி)",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "যক্ষ্মা (টিবি)",
+    "common_symptoms": [
+      "persistent cough",
+      "coughing up blood",
+      "weight loss",
+      "night sweats",
+      "fever",
+      "fatigue",
+      "chest pain"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "DOTS therapy (4 drugs)",
+          "dosage": "As per NTEP guidelines",
+          "duration": "6 months minimum"
+        }
+      ],
+      "referral": "DOTS center",
+      "isolation": "Required initially",
+      "nutrition": "High protein diet",
+      "follow_up": "Monthly until treatment completion"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Bacterial infection primarily affecting lungs"
+  },
+  {
+    "id": 212,
+    "disease_name": "Type 2 Diabetes",
+    "disease_name_hindi": "टाइप 2 मधुमेह",
+    "disease_name_tamil": "வகை 2 நீரிழிவு",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "টাইপ 2 ডায়াবেটিস",
+    "common_symptoms": [
+      "increased thirst",
+      "frequent urination",
+      "increased hunger",
+      "fatigue",
+      "blurred vision",
+      "slow healing wounds"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Twice daily with meals"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "1-2mg",
+          "frequency": "Once daily before breakfast",
+          "note": "If needed"
+        }
+      ],
+      "lifestyle": "Diet control, regular exercise, weight management",
+      "monitoring": "Blood sugar fasting and PP monthly",
+      "diet": "Low carbohydrate, high fiber",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Chronic condition affecting blood sugar regulation"
+  },
+  {
+    "id": 214,
+    "disease_name": "Skin Infections (Fungal)",
+    "disease_name_hindi": "त्वचा संक्रमण (फंगल)",
+    "disease_name_tamil": "தோல் தொற்றுகள் (பூஞ்சை)",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "চর্মের সংক্রমণ (ছত্রাক)",
+    "common_symptoms": [
+      "itching",
+      "redness",
+      "rash",
+      "scaling",
+      "ring-shaped patches",
+      "discoloration"
+    ],
+    "severity": "Low",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Clotrimazole cream",
+          "dosage": "Apply twice daily",
+          "duration": "2-4 weeks"
+        },
+        {
+          "name": "Fluconazole",
+          "dosage": "150mg",
+          "frequency": "Once weekly",
+          "duration": "2-4 weeks",
+          "note": "For severe cases"
+        }
+      ],
+      "hygiene": "Keep area clean and dry, avoid sharing towels",
+      "follow_up": "2 weeks"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Fungal infection of the skin"
+  },
+  {
+    "id": 216,
+    "disease_name": "Urinary Tract Infection",
+    "disease_name_hindi": "मूत्र मार्ग संक्रमण",
+    "disease_name_tamil": "சிறுநீர் பாதை தொற்று",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "মূত্রনালীর সংক্রমণ",
+    "common_symptoms": [
+      "burning during urination",
+      "frequent urination",
+      "urgency",
+      "cloudy urine",
+      "blood in urine",
+      "pelvic pain",
+      "fever"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Nitrofurantoin",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "duration": "5-7 days"
+        },
+        {
+          "name": "Ciprofloxacin",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "duration": "3-5 days",
+          "note": "Alternative"
+        }
+      ],
+      "hydration": "Drink plenty of water",
+      "hygiene": "Proper personal hygiene",
+      "follow_up": "3-5 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Bacterial infection of urinary system"
+  },
+  {
+    "id": 268,
+    "disease_name": "Chikungunya",
+    "disease_name_hindi": "चिकनगुनिया",
+    "disease_name_tamil": "சிக்குன்குனியா",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "চিকুঙ্গুয়া",
+    "common_symptoms": [
+      "high fever",
+      "severe joint pain",
+      "muscle pain",
+      "headache",
+      "rash",
+      "fatigue"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500-1000mg",
+          "frequency": "Every 6 hours"
+        }
+      ],
+      "avoid": [
+        "Aspirin",
+        "NSAIDs"
+      ],
+      "rest": true,
+      "hydration": "Oral fluids",
+      "follow_up": "7-10 days"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Mosquito-borne viral disease causing severe joint pain"
+  },
+  {
+    "id": 269,
+    "disease_name": "Japanese Encephalitis",
+    "disease_name_hindi": "जापानी इन्सेफेलाइटिस",
+    "disease_name_tamil": "ஜப்பானிய கழுத்து அழற்சி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "জাপানি এনসেফালাইটিস",
+    "common_symptoms": [
+      "high fever",
+      "headache",
+      "vomiting",
+      "confusion",
+      "seizures",
+      "stiff neck"
+    ],
+    "severity": "Critical",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Supportive care",
+          "dosage": "N/A"
+        },
+        {
+          "name": "Mannitol",
+          "dosage": "As needed",
+          "note": "For cerebral edema"
+        }
+      ],
+      "hospitalization": true,
+      "monitoring": "Neurological status",
+      "follow_up": "Immediate specialist referral"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Viral brain infection transmitted by mosquitoes"
+  },
+  {
+    "id": 270,
+    "disease_name": "Leptospirosis",
+    "disease_name_hindi": "लीप्टोस्पायरोसिस",
+    "disease_name_tamil": "லெப்டோஸ்பைரோசிஸ்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "লেপ্টোস্পায়ারোসিস",
+    "common_symptoms": [
+      "fever",
+      "headache",
+      "muscle pain",
+      "conjunctival suffusion",
+      "jaundice",
+      "bleeding"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Doxycycline",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "duration": "7 days"
+        },
+        {
+          "name": "Penicillin G",
+          "dosage": "1.5 million units",
+          "frequency": "Every 6 hours",
+          "note": "Severe cases"
+        }
+      ],
+      "hydration": true,
+      "follow_up": "5-7 days"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Bacterial infection from contaminated water"
+  },
+  {
+    "id": 271,
+    "disease_name": "Scrub Typhus",
+    "disease_name_hindi": "स्क्रब टाइफस",
+    "disease_name_tamil": "ஸ்க்ரப் டைஃபஸ்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "স্ক্রাব টাইফাস",
+    "common_symptoms": [
+      "fever",
+      "headache",
+      "rash",
+      "eschar",
+      "swollen lymph nodes",
+      "myalgia"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Doxycycline",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "duration": "7 days"
+        },
+        {
+          "name": "Azithromycin",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "duration": "5 days",
+          "note": "Alternative"
+        }
+      ],
+      "follow_up": "5 days"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Mite-borne bacterial infection"
+  },
+  {
+    "id": 272,
+    "disease_name": "Viral Hepatitis A",
+    "disease_name_hindi": "वायरल हेपेटाइटिस ए",
+    "disease_name_tamil": "வைரஸ் கல்லீரல் அழற்சி ஏ",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ভাইরাল হেপাটাইটিস এ",
+    "common_symptoms": [
+      "jaundice",
+      "fever",
+      "fatigue",
+      "nausea",
+      "vomiting",
+      "abdominal pain",
+      "dark urine"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Supportive care",
+          "dosage": "N/A"
+        },
+        {
+          "name": "Silymarin",
+          "dosage": "140mg",
+          "frequency": "Three times daily"
+        }
+      ],
+      "rest": true,
+      "diet": "Low fat diet",
+      "hydration": true,
+      "follow_up": "Weekly until recovery"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Liver infection from contaminated food/water"
+  },
+  {
+    "id": 273,
+    "disease_name": "Viral Hepatitis B",
+    "disease_name_hindi": "वायरल हेपेटाइटिस बी",
+    "disease_name_tamil": "வைரஸ் கல்லீரல் அழற்சி பி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ভাইরাল হেপাটাইটিস বি",
+    "common_symptoms": [
+      "jaundice",
+      "fatigue",
+      "abdominal pain",
+      "dark urine",
+      "loss of appetite"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Tenofovir",
+          "dosage": "300mg",
+          "frequency": "Once daily",
+          "note": "Chronic cases"
+        },
+        {
+          "name": "Entecavir",
+          "dosage": "0.5mg",
+          "frequency": "Once daily",
+          "note": "Alternative"
+        }
+      ],
+      "vaccination": "For contacts",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Viral liver infection, can become chronic"
+  },
+  {
+    "id": 274,
+    "disease_name": "Viral Hepatitis E",
+    "disease_name_hindi": "वायरल हेपेटाइटिस ई",
+    "disease_name_tamil": "வைரஸ் கல்லீரல் அழற்சி இ",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ভাইরাল হেপাটাইটিস ই",
+    "common_symptoms": [
+      "jaundice",
+      "fever",
+      "nausea",
+      "vomiting",
+      "abdominal pain",
+      "fatigue"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Supportive care",
+          "dosage": "N/A"
+        },
+        {
+          "name": "Ribavirin",
+          "dosage": "As per specialist",
+          "note": "Severe cases"
+        }
+      ],
+      "rest": true,
+      "hydration": true,
+      "follow_up": "Weekly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Waterborne viral hepatitis"
+  },
+  {
+    "id": 278,
+    "disease_name": "Whooping Cough (Pertussis)",
+    "disease_name_hindi": "काली खांसी",
+    "disease_name_tamil": "காசநோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "কাশি",
+    "common_symptoms": [
+      "severe coughing",
+      "whooping sound",
+      "vomiting after cough",
+      "runny nose",
+      "fever"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Azithromycin",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "duration": "5 days"
+        },
+        {
+          "name": "Erythromycin",
+          "dosage": "500mg",
+          "frequency": "Four times daily",
+          "duration": "14 days",
+          "note": "Alternative"
+        }
+      ],
+      "isolation": true,
+      "hydration": true,
+      "follow_up": "Weekly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 1,
+    "description": "Highly contagious bacterial respiratory infection"
+  },
+  {
+    "id": 279,
+    "disease_name": "Conjunctivitis",
+    "disease_name_hindi": "आंखों का संक्रमण",
+    "disease_name_tamil": "கண் தொற்று",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "চোখের সংক্রমণ",
+    "common_symptoms": [
+      "red eyes",
+      "itching",
+      "tearing",
+      "discharge",
+      "swollen eyelids"
+    ],
+    "severity": "Low",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Chloramphenicol eye drops",
+          "dosage": "1-2 drops",
+          "frequency": "Four times daily",
+          "duration": "5-7 days"
+        },
+        {
+          "name": "Artificial tears",
+          "dosage": "As needed"
+        }
+      ],
+      "hygiene": "Hand washing, avoid touching eyes",
+      "follow_up": "3-5 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Inflammation of conjunctiva"
+  },
+  {
+    "id": 280,
+    "disease_name": "Otitis Media",
+    "disease_name_hindi": "कान का संक्रमण",
+    "disease_name_tamil": "காது தொற்று",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "কানের সংক্রমণ",
+    "common_symptoms": [
+      "ear pain",
+      "fever",
+      "hearing loss",
+      "discharge from ear",
+      "irritability"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "dosage": "500mg",
+          "frequency": "Three times daily",
+          "duration": "7-10 days"
+        },
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours for pain"
+        }
+      ],
+      "follow_up": "48 hours after starting antibiotics"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Middle ear infection"
+  },
+  {
+    "id": 281,
+    "disease_name": "Acute Gastroenteritis",
+    "disease_name_hindi": "तीव्र गैस्ट्रोएंटेराइटिस",
+    "disease_name_tamil": "திடீர் வயிற்று அழற்சி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "তীব্র গ্যাস্ট্রোএন্টেরাইটিস",
+    "common_symptoms": [
+      "vomiting",
+      "diarrhea",
+      "abdominal pain",
+      "fever",
+      "dehydration"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "ORS",
+          "dosage": "As needed after each episode"
+        },
+        {
+          "name": "Ondansetron",
+          "dosage": "4-8mg",
+          "frequency": "Every 8 hours",
+          "note": "For vomiting"
+        }
+      ],
+      "hydration": true,
+      "diet": "BRAT diet",
+      "follow_up": "24-48 hours"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Acute stomach and intestinal infection"
+  },
+  {
+    "id": 284,
+    "disease_name": "Rheumatic Heart Disease",
+    "disease_name_hindi": "रीडमेटिक हार्ट डिजीज",
+    "disease_name_tamil": "நெஞ்சு நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "রিউম্যাটিক হার্ট ডিজিজ",
+    "common_symptoms": [
+      "shortness of breath",
+      "fatigue",
+      "chest pain",
+      "palpitations",
+      "swelling in legs"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Benzathine Penicillin",
+          "dosage": "1.2 million units",
+          "frequency": "Every 3-4 weeks"
+        },
+        {
+          "name": "Aspirin",
+          "dosage": "75-150mg",
+          "frequency": "Once daily"
+        }
+      ],
+      "prophylaxis": true,
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Heart damage from rheumatic fever"
+  },
+  {
+    "id": 285,
+    "disease_name": "Iron Deficiency Anemia",
+    "disease_name_hindi": "आयरन की कमी से एनीमिया",
+    "disease_name_tamil": "இரும்பு குறைபாடு இரத்த சோகை",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "আয়রনের অভাবে রক্তাল্পতা",
+    "common_symptoms": [
+      "fatigue",
+      "weakness",
+      "pallor",
+      "shortness of breath",
+      "brittle nails",
+      "hair loss"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Ferrous Sulfate",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "duration": "3 months"
+        },
+        {
+          "name": "Folic Acid",
+          "dosage": "5mg",
+          "frequency": "Once daily"
+        }
+      ],
+      "diet": "Iron-rich foods",
+      "follow_up": "1 month"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Anemia due to iron deficiency"
+  },
+  {
+    "id": 286,
+    "disease_name": "Vitamin D Deficiency",
+    "disease_name_hindi": "विटामिन डी की कमी",
+    "disease_name_tamil": "வைட்டமின் டி குறைபாடு",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ভিটামিন ডি এর অভাব",
+    "common_symptoms": [
+      "bone pain",
+      "muscle weakness",
+      "fatigue",
+      "frequent falls",
+      "delayed healing"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Cholecalciferol",
+          "dosage": "60,000 IU",
+          "frequency": "Once weekly",
+          "duration": "8 weeks"
+        },
+        {
+          "name": "Calcium carbonate",
+          "dosage": "500mg",
+          "frequency": "Twice daily"
+        }
+      ],
+      "sun_exposure": "15-20 minutes daily",
+      "follow_up": "3 months"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Deficiency of vitamin D affecting bone health"
+  },
+  {
+    "id": 287,
+    "disease_name": "Hypothyroidism",
+    "disease_name_hindi": "हाइपोथायरायडिज्म",
+    "disease_name_tamil": "கீழ் தைராய்டு",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "হাইপোথাইরয়েডিজম",
+    "common_symptoms": [
+      "fatigue",
+      "weight gain",
+      "cold intolerance",
+      "dry skin",
+      "hair loss",
+      "constipation"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Levothyroxine",
+          "dosage": "50-100mcg",
+          "frequency": "Once daily empty stomach"
+        }
+      ],
+      "monitoring": "TSH every 6-8 weeks initially",
+      "follow_up": "6 weeks"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Underactive thyroid gland"
+  },
+  {
+    "id": 288,
+    "disease_name": "Hyperthyroidism",
+    "disease_name_hindi": "हाइपरथायरायडिज्म",
+    "disease_name_tamil": "அதி தைராய்டு",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "হাইপারথাইরয়েডিজম",
+    "common_symptoms": [
+      "weight loss",
+      "heat intolerance",
+      "palpitations",
+      "tremors",
+      "anxiety",
+      "diarrhea"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Carbimazole",
+          "dosage": "10-20mg",
+          "frequency": "Three times daily"
+        },
+        {
+          "name": "Propranolol",
+          "dosage": "40mg",
+          "frequency": "Three times daily",
+          "note": "For symptoms"
+        }
+      ],
+      "follow_up": "2-4 weeks"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Overactive thyroid gland"
+  },
+  {
+    "id": 289,
+    "disease_name": "Asthma",
+    "disease_name_hindi": "दमा",
+    "disease_name_tamil": "ஸ்திரீய நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ধ্বংস",
+    "common_symptoms": [
+      "wheezing",
+      "shortness of breath",
+      "chest tightness",
+      "cough"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Salbutamol inhaler",
+          "dosage": "2 puffs",
+          "frequency": "As needed"
+        },
+        {
+          "name": "Budesonide inhaler",
+          "dosage": "200mcg",
+          "frequency": "Twice daily",
+          "note": "Maintenance"
+        }
+      ],
+      "avoid_triggers": true,
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Chronic respiratory condition"
+  },
+  {
+    "id": 290,
+    "disease_name": "Chronic Obstructive Pulmonary Disease",
+    "disease_name_hindi": "पुरानी रुकावट वाली फेफड़ों की बीमारी",
+    "disease_name_tamil": "நிலையான சுவாச நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ক্রনিক অবস্ট্রাকটিভ পালমোনারি ডিজিজ",
+    "common_symptoms": [
+      "chronic cough",
+      "sputum production",
+      "shortness of breath",
+      "wheezing"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Salbutamol + Ipratropium inhaler",
+          "dosage": "2 puffs",
+          "frequency": "Four times daily"
+        },
+        {
+          "name": "Tiotropium inhaler",
+          "dosage": "18mcg",
+          "frequency": "Once daily"
+        }
+      ],
+      "oxygen_therapy": "If needed",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Progressive lung disease"
+  },
+  {
+    "id": 291,
+    "disease_name": "Coronary Artery Disease",
+    "disease_name_hindi": "कोरोनरी धमनी रोग",
+    "disease_name_tamil": "இதய நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "করোনারি ধমনীর রোগ",
+    "common_symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "fatigue",
+      "sweating",
+      "nausea"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Aspirin",
+          "dosage": "75mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "20-40mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Metoprolol",
+          "dosage": "25-50mg",
+          "frequency": "Twice daily"
+        }
+      ],
+      "lifestyle": "Diet, exercise, smoking cessation",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Narrowing of coronary arteries"
+  },
+  {
+    "id": 314,
+    "disease_name": "Malaria",
+    "disease_name_hindi": "मलेरिया",
+    "disease_name_tamil": "மலேரியா",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ম্যালেরিয়া",
+    "common_symptoms": [
+      "fever",
+      "chills",
+      "headache",
+      "sweating",
+      "fatigue",
+      "nausea",
+      "vomiting"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Artemisinin-based combination therapy (ACT)",
+          "dosage": "As per weight",
+          "duration": "3 days"
+        },
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours",
+          "purpose": "For fever"
+        }
+      ],
+      "rest": true,
+      "hydration": "Increase fluid intake",
+      "follow_up": "3 days"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Mosquito-borne infectious disease common in rural areas"
+  },
+  {
+    "id": 315,
+    "disease_name": "Dengue Fever",
+    "disease_name_hindi": "डेंगू बुखार",
+    "disease_name_tamil": "டெங்கு காய்ச்சல்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ডেঙ্গু জ্বর",
+    "common_symptoms": [
+      "high fever",
+      "severe headache",
+      "eye pain",
+      "muscle/joint pain",
+      "rash",
+      "bleeding"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours"
+        }
+      ],
+      "avoid": [
+        "Aspirin",
+        "Ibuprofen",
+        "NSAIDs"
+      ],
+      "hydration": "Oral/IV fluids",
+      "monitoring": "Platelet count, hematocrit",
+      "follow_up": "Daily during critical phase"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Mosquito-borne viral infection with potential hemorrhagic complications"
+  },
+  {
+    "id": 316,
+    "disease_name": "Tuberculosis",
+    "disease_name_hindi": "क्षय रोग",
+    "disease_name_tamil": "காசநோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ক্ষয়রোগ",
+    "common_symptoms": [
+      "persistent cough",
+      "blood in sputum",
+      "night sweats",
+      "weight loss",
+      "fever",
+      "fatigue"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "HRZE (Isoniazid + Rifampicin + Pyrazinamide + Ethambutol)",
+          "dosage": "2 months intensive phase"
+        },
+        {
+          "name": "HR (Isoniazid + Rifampicin)",
+          "dosage": "4 months continuation phase"
+        }
+      ],
+      "dot": true,
+      "nutrition": "High protein diet",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Bacterial infection primarily affecting lungs, highly contagious"
+  },
+  {
+    "id": 317,
+    "disease_name": "Typhoid Fever",
+    "disease_name_hindi": "टाइफाइड बुखार",
+    "disease_name_tamil": "டைபாய்டு காய்ச்சல்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "টাইফয়েড জ্বর",
+    "common_symptoms": [
+      "prolonged fever",
+      "abdominal pain",
+      "constipation/diarrhea",
+      "headache",
+      "rose spots"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Ceftriaxone",
+          "dosage": "2g",
+          "frequency": "Once daily IV",
+          "duration": "10-14 days"
+        },
+        {
+          "name": "Azithromycin",
+          "dosage": "1g",
+          "frequency": "Single dose",
+          "note": "Alternative"
+        }
+      ],
+      "hydration": true,
+      "follow_up": "7 days after fever subsides"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Bacterial infection from contaminated food/water"
+  },
+  {
+    "id": 318,
+    "disease_name": "Cholera",
+    "disease_name_hindi": "हैजा",
+    "disease_name_tamil": "கொலரா",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "হলুদ জ্বর",
+    "common_symptoms": [
+      "watery diarrhea",
+      "vomiting",
+      "leg cramps",
+      "dehydration",
+      "rapid heart rate"
+    ],
+    "severity": "Critical",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "ORS",
+          "dosage": "Rapid rehydration"
+        },
+        {
+          "name": "Doxycycline",
+          "dosage": "300mg",
+          "frequency": "Single dose"
+        },
+        {
+          "name": "Azithromycin",
+          "dosage": "1g",
+          "frequency": "Single dose",
+          "note": "Alternative"
+        }
+      ],
+      "hospitalization": true,
+      "iv_fluids": true,
+      "follow_up": "Immediate"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Acute diarrheal illness caused by Vibrio cholerae"
+  },
+  {
+    "id": 319,
+    "disease_name": "Scabies",
+    "disease_name_hindi": "खाज खुजली",
+    "disease_name_tamil": "தோல் நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "খাজ",
+    "common_symptoms": [
+      "intense itching",
+      "rash",
+      "burrows in skin",
+      "worse at night"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Permethrin 5% cream",
+          "dosage": "Apply whole body",
+          "duration": "Repeat after 7 days"
+        },
+        {
+          "name": "Ivermectin",
+          "dosage": "200mcg/kg",
+          "frequency": "Single dose, repeat after 7-14 days"
+        }
+      ],
+      "hygiene": "Wash all clothes and bedding at 60°C",
+      "follow_up": "7 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Contagious skin infestation by Sarcoptes scabiei mites"
+  },
+  {
+    "id": 320,
+    "disease_name": "Leprosy",
+    "disease_name_hindi": "कुष्ठ रोग",
+    "disease_name_tamil": "குஷ்ட நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "কুষ্ঠরোগ",
+    "common_symptoms": [
+      "skin lesions",
+      "numbness",
+      "muscle weakness",
+      "nerve thickening",
+      "loss of sensation"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Multi-Drug Therapy (MDT)",
+          "dosage": "Dapsone + Rifampicin + Clofazimine",
+          "duration": "6-12 months"
+        }
+      ],
+      "free_treatment": true,
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Chronic bacterial infection affecting skin and nerves"
+  },
+  {
+    "id": 321,
+    "disease_name": "Pneumonia",
+    "disease_name_hindi": "निमोनिया",
+    "disease_name_tamil": "நிமோனியா",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "নিউমোনিয়া",
+    "common_symptoms": [
+      "fever",
+      "cough",
+      "chest pain",
+      "shortness of breath",
+      "sputum production"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Amoxicillin",
+          "dosage": "1g",
+          "frequency": "Three times daily",
+          "duration": "5-7 days"
+        },
+        {
+          "name": "Azithromycin",
+          "dosage": "500mg",
+          "frequency": "Once daily",
+          "duration": "3-5 days",
+          "note": "Alternative"
+        }
+      ],
+      "oxygen": "If SpO2 <92%",
+      "hydration": true,
+      "follow_up": "48 hours"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Lung infection causing inflammation and fluid accumulation"
+  },
+  {
+    "id": 322,
+    "disease_name": "Bronchial Asthma",
+    "disease_name_hindi": "ब्रोंकियल अस्थमा",
+    "disease_name_tamil": "சுவாச நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ব্রঙ্কিয়াল অ্যাজমা",
+    "common_symptoms": [
+      "wheezing",
+      "shortness of breath",
+      "chest tightness",
+      "coughing"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Salbutamol inhaler",
+          "dosage": "2 puffs",
+          "frequency": "As needed"
+        },
+        {
+          "name": "Budesonide inhaler",
+          "dosage": "200mcg",
+          "frequency": "Twice daily"
+        },
+        {
+          "name": "Montelukast",
+          "dosage": "10mg",
+          "frequency": "Once daily at night"
+        }
+      ],
+      "avoid_triggers": true,
+      "peak_flow_monitoring": true,
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Chronic inflammatory airway disease"
+  },
+  {
+    "id": 323,
+    "disease_name": "Hypertension",
+    "disease_name_hindi": "उच्च रक्तचाप",
+    "disease_name_tamil": "உயர் இரத்த அழுத்தம்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "উচ্চ রক্তচাপ",
+    "common_symptoms": [
+      "headache",
+      "dizziness",
+      "blurred vision",
+      "chest pain",
+      "shortness of breath"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "5-10mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Losartan",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "note": "Alternative"
+        },
+        {
+          "name": "Hydrochlorothiazide",
+          "dosage": "12.5-25mg",
+          "frequency": "Once daily"
+        }
+      ],
+      "lifestyle": "Low salt diet, exercise, weight management",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Chronic elevation of blood pressure"
+  },
+  {
+    "id": 324,
+    "disease_name": "Diabetes Mellitus Type 2",
+    "disease_name_hindi": "मधुमेह टाइप 2",
+    "disease_name_tamil": "நீரிழிவு நோய் வகை 2",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "মধুমেহের দ্বিতীয় ধরন",
+    "common_symptoms": [
+      "increased thirst",
+      "frequent urination",
+      "weight loss",
+      "fatigue",
+      "blurred vision"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "duration": "Lifelong"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "1-4mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Insulin",
+          "dosage": "As per specialist",
+          "note": "Advanced cases"
+        }
+      ],
+      "diet": "Diabetic diet",
+      "exercise": "30 minutes daily",
+      "monitoring": "Blood sugar weekly",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Chronic metabolic disorder with elevated blood glucose"
+  },
+  {
+    "id": 325,
+    "disease_name": "Peptic Ulcer Disease",
+    "disease_name_hindi": "पेप्टिक अल्सर",
+    "disease_name_tamil": "வயிற்று புண்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "পেপটিক আলসার",
+    "common_symptoms": [
+      "abdominal pain",
+      "burning stomach pain",
+      "bloating",
+      "heartburn",
+      "nausea"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Pantoprazole",
+          "dosage": "40mg",
+          "frequency": "Once daily before breakfast"
+        },
+        {
+          "name": "Amoxicillin",
+          "dosage": "1g",
+          "frequency": "Twice daily",
+          "duration": "14 days"
+        },
+        {
+          "name": "Clarithromycin",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "duration": "14 days"
+        }
+      ],
+      "diet": "Avoid spicy, acidic foods",
+      "follow_up": "2 weeks"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Ulcers in stomach or duodenum"
+  },
+  {
+    "id": 326,
+    "disease_name": "Epilepsy",
+    "disease_name_hindi": "मिर्गी",
+    "disease_name_tamil": "மூட்டைப்போடு",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "মির্গি",
+    "common_symptoms": [
+      "seizures",
+      "loss of consciousness",
+      "convulsions",
+      "confusion",
+      "incontinence"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Carbamazepine",
+          "dosage": "200mg",
+          "frequency": "Twice daily"
+        },
+        {
+          "name": "Levetiracetam",
+          "dosage": "500mg",
+          "frequency": "Twice daily",
+          "note": "Alternative"
+        },
+        {
+          "name": "Phenytoin",
+          "dosage": "100mg",
+          "frequency": "Three times daily"
+        }
+      ],
+      "compliance": "Never miss doses",
+      "follow_up": "Monthly initially, then 3-6 months"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Chronic neurological disorder with recurrent seizures"
+  },
+  {
+    "id": 327,
+    "disease_name": "Osteoarthritis",
+    "disease_name_hindi": "ऑस्टियोआर्थराइटिस",
+    "disease_name_tamil": "எலும்பு மூட்டு நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "অস্টিওআর্থ্রাইটিস",
+    "common_symptoms": [
+      "joint pain",
+      "stiffness",
+      "swelling",
+      "reduced range of motion",
+      "crepitus"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500-1000mg",
+          "frequency": "Three times daily"
+        },
+        {
+          "name": "Diclofenac",
+          "dosage": "50mg",
+          "frequency": "Twice daily",
+          "note": "Short term"
+        },
+        {
+          "name": "Glucosamine",
+          "dosage": "1500mg",
+          "frequency": "Once daily"
+        }
+      ],
+      "physiotherapy": true,
+      "weight_management": true,
+      "follow_up": "3 months"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Degenerative joint disease affecting cartilage"
+  },
+  {
+    "id": 328,
+    "disease_name": "Cataract",
+    "disease_name_hindi": "मोतियाबिंद",
+    "disease_name_tamil": "கண் புரை",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "মোতিবিন্দু",
+    "common_symptoms": [
+      "blurred vision",
+      "glare sensitivity",
+      "color fading",
+      "double vision"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Prednisolone eye drops",
+          "dosage": "1 drop 4 times daily",
+          "note": "Post-surgery"
+        }
+      ],
+      "surgery": "Phacoemulsification with IOL",
+      "follow_up": "1 week, 1 month, 3 months"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Clouding of the eye's natural lens"
+  },
+  {
+    "id": 329,
+    "disease_name": "Chronic Kidney Disease",
+    "disease_name_hindi": "पुरानी गुर्दे की बीमारी",
+    "disease_name_tamil": "நீரிழிவு நோய்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "ক্রনিক কিডনি ডিজিজ",
+    "common_symptoms": [
+      "fatigue",
+      "swelling",
+      "shortness of breath",
+      "nausea",
+      "itching",
+      "reduced urine output"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "dosage": "5-10mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Atenolol",
+          "dosage": "25-50mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Calcium carbonate",
+          "dosage": "500mg",
+          "frequency": "Three times daily"
+        }
+      ],
+      "diet": "Low protein, low salt, low potassium",
+      "dialysis": "Stage 4-5",
+      "follow_up": "Monthly"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Progressive loss of kidney function"
+  },
+  {
+    "id": 330,
+    "disease_name": "Pelvic Inflammatory Disease",
+    "disease_name_hindi": "पेल्विक इन्फ्लेमेटरी डिजीज",
+    "disease_name_tamil": "தொப்புள் அழற்சி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "পেলভিক ইনফ্লামেটরি ডিজিজ",
+    "common_symptoms": [
+      "lower abdominal pain",
+      "vaginal discharge",
+      "fever",
+      "painful intercourse",
+      "irregular bleeding"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Ceftriaxone",
+          "dosage": "250mg",
+          "frequency": "Single IM dose"
+        },
+        {
+          "name": "Doxycycline",
+          "dosage": "100mg",
+          "frequency": "Twice daily",
+          "duration": "14 days"
+        },
+        {
+          "name": "Metronidazole",
+          "dosage": "400mg",
+          "frequency": "Twice daily",
+          "duration": "14 days"
+        }
+      ],
+      "hospitalization": "Severe cases",
+      "follow_up": "72 hours"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Infection of female reproductive organs"
+  },
+  {
+    "id": 331,
+    "disease_name": "Depression",
+    "disease_name_hindi": "अवसाद",
+    "disease_name_tamil": "மனச்சோர்வு",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "অবসাদ",
+    "common_symptoms": [
+      "persistent sadness",
+      "loss of interest",
+      "fatigue",
+      "sleep disturbance",
+      "appetite changes",
+      "suicidal thoughts"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Sertraline",
+          "dosage": "50mg",
+          "frequency": "Once daily",
+          "duration": "Minimum 6 months"
+        },
+        {
+          "name": "Escitalopram",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "note": "Alternative"
+        }
+      ],
+      "counseling": true,
+      "lifestyle": "Regular exercise, social support",
+      "follow_up": "2 weeks initially"
+    },
+    "requires_specialist": 1,
+    "occurrence_count": 0,
+    "description": "Mood disorder causing persistent sadness"
+  },
+  {
+    "id": 332,
+    "disease_name": "Anemia",
+    "disease_name_hindi": "रक्ताल्पता",
+    "disease_name_tamil": "இரத்த சோகை",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "রক্তাল্পতা",
+    "common_symptoms": [
+      "fatigue",
+      "pallor",
+      "shortness of breath",
+      "dizziness",
+      "brittle nails"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Ferrous Sulfate",
+          "dosage": "200mg",
+          "frequency": "Once daily",
+          "duration": "3 months"
+        },
+        {
+          "name": "Folic Acid",
+          "dosage": "5mg",
+          "frequency": "Once daily"
+        },
+        {
+          "name": "Vitamin B12",
+          "dosage": "1000mcg",
+          "frequency": "Once daily"
+        }
+      ],
+      "diet": "Iron-rich foods (spinach, lentils, meat)",
+      "follow_up": "1 month"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Condition with reduced red blood cells or hemoglobin"
+  },
+  {
+    "id": 333,
+    "disease_name": "Chickenpox",
+    "disease_name_hindi": "चिकन पॉक्स",
+    "disease_name_tamil": "கோழி புரட்சி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "চিকেন পক্স",
+    "common_symptoms": [
+      "fever",
+      "itching",
+      "rash",
+      "blisters",
+      "fatigue"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Acyclovir",
+          "dosage": "800mg",
+          "frequency": "Five times daily",
+          "duration": "7 days",
+          "note": "Severe cases"
+        },
+        {
+          "name": "Calamine lotion",
+          "dosage": "Apply as needed"
+        },
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours"
+        }
+      ],
+      "isolation": true,
+      "hygiene": "Keep lesions clean",
+      "follow_up": "7 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Contagious viral infection causing rash"
+  },
+  {
+    "id": 334,
+    "disease_name": "Measles",
+    "disease_name_hindi": "खसरा",
+    "disease_name_tamil": "காய்ச்சல்",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "খোসপাঁচড়া",
+    "common_symptoms": [
+      "high fever",
+      "cough",
+      "runny nose",
+      "red eyes",
+      "rash",
+      "Koplik spots"
+    ],
+    "severity": "High",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Vitamin A",
+          "dosage": "200,000 IU",
+          "frequency": "Once daily for 2 days",
+          "note": "Children"
+        },
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours"
+        }
+      ],
+      "isolation": true,
+      "hydration": true,
+      "follow_up": "Daily until rash fades"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Highly contagious viral infection"
+  },
+  {
+    "id": 335,
+    "disease_name": "Mumps",
+    "disease_name_hindi": "गलगंड",
+    "disease_name_tamil": "முகப்பிடி",
+    "disease_name_telugu": "",
+    "disease_name_bengali": "গালগাঁঠা",
+    "common_symptoms": [
+      "swollen salivary glands",
+      "fever",
+      "headache",
+      "muscle aches",
+      "fatigue"
+    ],
+    "severity": "Moderate",
+    "treatment_protocol": {
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours"
+        },
+        {
+          "name": "Ibuprofen",
+          "dosage": "400mg",
+          "frequency": "Every 8 hours"
+        }
+      ],
+      "rest": true,
+      "hydration": true,
+      "isolation": true,
+      "follow_up": "5-7 days"
+    },
+    "requires_specialist": 0,
+    "occurrence_count": 0,
+    "description": "Viral infection affecting salivary glands"
+  }
+]
